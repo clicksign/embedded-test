@@ -1,4 +1,4 @@
-FROM node:18-alpine
+FROM node:24-alpine
 
 WORKDIR /app
 COPY package.json yarn.lock .
@@ -7,4 +7,6 @@ RUN yarn install --check-files
 COPY index.html style.css .
 EXPOSE 5173
 
+# --host: necessário para o port mapping do Docker alcançar o dev server no container.
+# Publicar a porta somente no loopback do host (ver docker-compose.yml).
 CMD ["yarn", "dev", "--host"]

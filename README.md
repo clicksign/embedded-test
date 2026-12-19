@@ -12,7 +12,7 @@ Para o uso em testes para o Tokenless, você pode utilizar o link: [**Tokenless*
 
 
 ## Ambiente local
-1. Você precisará do [nodejs](https://nodejs.org).
+1. Você precisará do [Node.js](https://nodejs.org) **≥ 22.12** (LTS recomendado; o Docker usa `node:24-alpine`).
 2. Um gerenciador de dependências NPM para instalação da única dependência: [Vite](https://vitejs.dev)
    > Estamos utilizando o [Yarn](https://yarnpkg.com/)
 4. Instalar as dependências setadas no projeto: `yarn install`
@@ -24,7 +24,9 @@ Para o uso em testes para o Tokenless, você pode utilizar o link: [**Tokenless*
 3. Executar o comando `docker-compose up` para subir as aplicações (v1 e v2).
     1. Executar o comando `docker-compose up batch` para subir apenas a aplicação v1 (batch).
     2. Executar o comando `docker-compose up envelope` para subir apenas a aplicação v2 (envelope).
-4. Acessar a aplicação em `http://localhost:5173` para a versão v1 (batch) ou `http://localhost:5174` para a versão v2 (envelope).
+4. Acessar a aplicação em `http://127.0.0.1:5173` para a versão v1 (batch) ou `http://127.0.0.1:5174` para a versão v2 (envelope).
+
+> O ambiente Docker publica as portas do Vite apenas em `127.0.0.1` no host. O flag `--host` nos Dockerfiles existe só para o dev server responder dentro do container; a demonstração pública em produção é o [GitHub Pages](https://clicksign.github.io/embedded-test) (build estático, sem Vite em runtime).
 
 ## Como contribuir
 A sua contribuição é bem-vinda!
