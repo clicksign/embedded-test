@@ -12,7 +12,7 @@ Para o uso em testes para o Tokenless, você pode utilizar o link: [**Tokenless*
 
 
 ## Ambiente local
-1. Você precisará do [Node.js](https://nodejs.org) **≥ 22.12** (LTS recomendado; o Docker usa `node:24-alpine`).
+1. Você precisará do [Node.js](https://nodejs.org) **≥ 22.12** (o Vite 8 também aceita o 20.19, mas a linha 20 saiu do suporte; o Docker usa `node:24-alpine`).
 2. Um gerenciador de dependências NPM para instalação da única dependência: [Vite](https://vitejs.dev)
    > Estamos utilizando o [Yarn](https://yarnpkg.com/)
 4. Instalar as dependências setadas no projeto: `yarn install`
